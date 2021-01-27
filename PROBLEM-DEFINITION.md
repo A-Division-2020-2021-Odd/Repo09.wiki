@@ -13,7 +13,7 @@
 |06|What should be the price of the machine?|It must not exceed Rs.4500.|
 |07|How should the machine be?|It should be easy to use and durable.|
 |08|Should the machine be indoor or outdoor?|It must be indoor.|
-|09|What should be size of the product?|The product must be under 3 inch.| 
+|09|What should be size of the product?|The product must be under 3 inch.|
 
 
 ## 1.2 Questions and answers with respect to helper
@@ -39,3 +39,44 @@
 |08|Size of the product should be.| less than 2 inch.|
 |09|Special requirements for the machine.| It should have internal wires and buttons.|
 |10|The next procedure after stamping.| Product should be moved to the collecting box.| 
+
+
+## 1.4 Objectives of project
+|Sl.no| List of objectives|
+|-----|-------------------|
+|01| The stamping machine will stamp sweets|
+|02| Machine is easy to use,durable,user friendly and hygiene
+|03| It is an indoor machine|
+|04| It should be portable|
+
+## 1.5 Constraints of project
+|Sl.no| List of constraints|
+|-----|--------------------|
+|01| It stamps 4 sweets per minute|
+|02| It stamps for 2 desingns|
+|03| It occupies 1.5 * 1.5 * 1.5 feets of space|
+|04| It can stamp only one product simultaenously|
+|05| It should not be more than 2 kg|
+|06| Cost of machine should not exceed Rs.4500|
+|07| The product must be atleast 3 inch for stamping|
+|08| Cost of the machine should not exceed Rs.4000|
+ 
+
+## 1.6 Functions of project 
+|Sl.no| List of functions|
+|-----|------------------|
+|01| It should have buttons to turn on and off the machine|
+|02| Machine will hold the product after stamping|
+|03| The product should be moved to the collecting box|
+
+
+## Final Problem Defination
+### Objective
+Design a semi-automatic stamping machine for a sweet mart,
+which should be an indoor machine used for stamping the sweets in the sweet mart. The machine should be easy to use, user friendly,durable, portable and Hygienic
+
+### Constrains
+The machine should be under 1.5 cubic feet of space. It should be able to stamp atleast 4 sweets per minute and must stamp for 2 designs .The weight of the machine should be under 2 kg and budget to build the machine must be under Rs.4000 and the sweet must be atleast 1.5 inch for stamping
+
+### Functions
+The machine should have buttons to turn on and off the machine.The machine will hold the sweet after stamping and should be moved to the collecting box after stamping 

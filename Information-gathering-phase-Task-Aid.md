@@ -1,6 +1,12 @@
-∞ AUTOMATIC STAMPING MACHINE.
 
-∞ NEED STATEMENT
+
+
+
+AUTOMATIC STAMPING MACHINE 
+
+ NEED STATEMENT:
+The process of stamping/printing on the sweets is manual in the packaging marts.Continous manual stamping requires lot of effort and results in fatigue.To overcome this problem ,the Mart is in need of automatic stamping machine which can stamp designs on sweets.
+
 
 
 

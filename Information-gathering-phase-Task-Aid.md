@@ -1,3 +1,28 @@
+
+
+
+
+AUTOMATIC STAMPING MACHINE 
+
+NEED STATEMENT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 TEAM NO- 09
 
 ROLL NUMBERS-116,108,119,127

@@ -2,17 +2,14 @@
 
 
 
- AUTOMATIC STAMPING MACHINE 
+  | AUTOMATIC STAMPING MACHINE |
 
- NEED STATEMENT:The process of stamping/printing on the sweets is manual in the packaging marts.Continous manual stamping requires lot of effort and results in fatigue.To overcome this problem ,the Mart is in need of automatic stamping machine which can stamp designs on sweets.
-
-
-
+ NEED STATEMENT:
+The process of stamping/printing on the sweets is manual in the packaging marts.Continous manual stamping requires lot of effort and results in fatigue.To overcome this problem ,the Mart is in need of automatic stamping machine which can stamp designs on sweets.
 
 
-
-
-
+INTRODUCTION
+The convinient method for object stamping is manual,it is very time consuming and in non-automatic form.Continous stamping or printing results in hand fatigue requires lots of efforts and also affects the accuracy to result so the manual method must be replaced by PLC Automation. Automatic stamping of object has recieved significant attention because automatic stamping is reliable and reproducible.this not only reduce manual effort but also gives more time for marketing also prevent danger which might occur when human being works in hazardous environment.Automation greatly improves the profiit and productivity,it is very scalable. 
 
 
 
@@ -34,11 +31,6 @@ TEAM NO- 09
 ROLL NUMBERS-116,108,119,127
 
 NEED STATEMENT -AUTOMATIC STAMPING MACHINE.
-
-List of componenets And sub-componenets 
-Used for the project with the detailed
-Information About the working 
-Principle,construction,Interaction Aspects.
 
 
 |Sl.No|URL/internet Link address|Describe solution and principle|List the Mechanical components|List the Electronic components|List is functions|

@@ -17,6 +17,7 @@ The convinient method for object stamping is manual,it is very time consuming an
 SOURCE OF INFORMATION.
 
 .Internet.
+
 .youtube.
 
 

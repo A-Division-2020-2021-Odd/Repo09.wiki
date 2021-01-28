@@ -2,10 +2,15 @@
 
 
 
-  | AUTOMATIC STAMPING MACHINE |
+ AUTOMATIC STAMPING MACHINE 
 
  NEED STATEMENT:
 The process of stamping/printing on the sweets is manual in the packaging marts.Continous manual stamping requires lot of effort and results in fatigue.To overcome this problem ,the Mart is in need of automatic stamping machine which can stamp designs on sweets.
+
+
+
+
+
 
 
 
@@ -30,6 +35,10 @@ TEAM NO- 09
 ROLL NUMBERS-116,108,119,127
 
 NEED STATEMENT -AUTOMATIC STAMPING MACHINE.
+List of componenets And sub-componenets 
+Used for the project with the detailed
+Information About the working 
+Principle,construction,Interaction Aspects.
 
 
 |Sl.No|URL/internet Link address|Describe solution and principle|List the Mechanical components|List the Electronic components|List is functions|

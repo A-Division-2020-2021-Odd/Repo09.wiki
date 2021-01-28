@@ -1,8 +1,8 @@
-Team No	09
+TEAM NO- 09
 
-Roll number	116,108,119,127
+ROLL NUMBERS-116,108,119,127
 
-Need statement	Automatic stamping machine.
+NEED STATEMENT -AUTOMATIC STAMPING MACHINE.
 
 
 |Sl.No|URL/internet Link address|Describe solution and principle|List the Mechanical components|List the Electronic components|List is functions|

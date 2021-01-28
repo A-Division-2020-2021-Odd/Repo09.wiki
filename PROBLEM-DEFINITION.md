@@ -44,30 +44,30 @@
 ## 1.4 Objectives of project
 |Sl.no| List of objectives|
 |-----|-------------------|
-|01| The stamping machine will stamp sweets|
-|02| Machine is easy to use,durable,user friendly and hygiene
-|03| It is an indoor machine|
-|04| It should be portable|
+|01| The stamping machine will stamp sweets.|
+|02| Machine is easy to use,durable,user friendly and hygiene.
+|03| It is an indoor machine.|
+|04| It should be portable.|
 
 ## 1.5 Constraints of project
 |Sl.no| List of constraints|
 |-----|--------------------|
-|01| It stamps 4 sweets per minute|
-|02| It stamps for 2 desingns|
-|03| It occupies 1.5 * 1.5 * 1.5 feets of space|
-|04| It can stamp only one product simultaenously|
-|05| It should not be more than 2 kg|
-|06| Cost of machine should not exceed Rs.4500|
-|07| The product must be atleast 3 inch for stamping|
-|08| Cost of the machine should not exceed Rs.4000|
+|01| It stamps 4 sweets per minute.|
+|02| It stamps for 2 desingns.|
+|03| It occupies 1.5 * 1.5 * 1.5 feets of space.|
+|04| It can stamp only one product simultaenously.|
+|05| It should not be more than 2 kg.|
+|06| Cost of machine should not exceed Rs.4500.|
+|07| The product must be atleast 3 inch for stamping.|
+|08| Cost of the machine should not exceed Rs.4000.|
  
 
 ## 1.6 Functions of project 
 |Sl.no| List of functions|
 |-----|------------------|
-|01| It should have buttons to turn on and off the machine|
-|02| Machine will hold the product after stamping|
-|03| The product should be moved to the collecting box|
+|01| It should have buttons to turn on and off the machine.|
+|02| Machine will hold the product after stamping.|
+|03| The product should be moved to the collecting box.|
 
 
 ## Final Problem Defination

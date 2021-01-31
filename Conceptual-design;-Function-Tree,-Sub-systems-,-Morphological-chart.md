@@ -24,5 +24,5 @@
 ## 5.CONCEPTUAL DESIGNS
 ### 4.1 Design 1.
 ![Design 1.](https://github.com/A-Division-2020-2021-Odd/Repo09/blob/main/design%201..jpg)
-### 4.1 Design 2
-![Design 2.](
+### 4.2 Design 2
+![Design 2.](https://github.com/A-Division-2020-2021-Odd/Repo09/blob/main/IMG_20210130_134607__01.jpg)

@@ -1,17 +1,26 @@
-
-#              1.FUNCTION TREE
+## 1.LIST OF FUNCTIONS
+### * Hold one sweet at a time
+### * Hold design
+### * Change design
+### * Apply force on stamp
+### * Stamp the design
+### * Forward sweet
+### * Collect sweet
+### * ON/Off buttons
+### * Detect sweet
+#              2.FUNCTION TREE
 
 ![FUNCTION TREE](https://github.com/A-Division-2020-2021-Odd/Repo09/blob/main/function%20tree.jpg)
 
 
-## 2.SUB SYSTEMS IDENTIFIED
+## 3.SUB SYSTEMS IDENTIFIED
 ### *  Holding unit
 ### *  Stamping unit
 ### * Indication unit
 
-## 3.MORPHOLOGICAL CHART
+## 4.MORPHOLOGICAL CHART
 ![morphological chart](https://github.com/A-Division-2020-2021-Odd/Repo09/blob/main/morph%20chart.jpg)
 
-## 4.CONCEPTUAL DESIGNS
+## 5.CONCEPTUAL DESIGNS
 ### 4.1 Design 1.
 ![Design 1.](https://github.com/A-Division-2020-2021-Odd/Repo09/blob/main/design%201..jpg)

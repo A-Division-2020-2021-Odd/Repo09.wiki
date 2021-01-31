@@ -6,7 +6,7 @@
 ### * Stamp the design
 ### * Forward sweet
 ### * Collect sweet
-### * ON/Off buttons
+### * On/Off buttons
 ### * Detect sweet
 #              2.FUNCTION TREE
 

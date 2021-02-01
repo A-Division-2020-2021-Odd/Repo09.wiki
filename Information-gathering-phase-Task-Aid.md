@@ -2,7 +2,12 @@
 
 
 
-  | AUTOMATIC STAMPING MACHINE |
+   AUTOMATIC STAMPING MACHINE
+
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTElSsdG7b_QVkaS_SWPZtsEM)
+
+ 
 
  NEED STATEMENT:
 
@@ -31,6 +36,7 @@ Finally, it is essential that the process variables be understood. All manufactu
 
 
 
+
 SOURCE OF INFORMATION.
 
 .Internet.
@@ -39,9 +45,17 @@ SOURCE OF INFORMATION.
 
 
 
+
 ABOUT THIS PROJECT.
 
 All product automation processes require labeling or stamping as a last step to brand the finished product. Different types of products require different types of labeling/stamping mechanisms. Here we demonstrate a complete stamping/labeling system that stamps the logo on a square product as it moves on a conveyor. The system consists of a conveyor belt driven by a motor. The conveyor is used to lead the product to the stamping base. Once the product reaches the stamping base, the stamping assembly is active which is a combination of 2 pneumatic pistons integrated with a stamp. The stamping assembly presses the stamp on an inkpad and then moves to stamp the ink label onto the product. After this the product is push on towards the second conveyor belt and separated out of the system into a tray. The system is powered by a PLC and integrated with proximity sensor to detect product. The PLC is used to detect product at each stage, move the product through the system by operating the conveyors accordingly, operate stamping mechanism and then move the product to the final tray.
+
+
+
+
+
+https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnf9Nd5qlM-FJiu-o9NsWGpbswIzJQG9Drjw&usqp=CAU
+Show in folder
 
 
 

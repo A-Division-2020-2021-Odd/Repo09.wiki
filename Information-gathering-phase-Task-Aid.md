@@ -3,7 +3,7 @@
 
 
  #  AUTOMATIC STAMPING MACHINE
-(https://github.com/A-Division-2020-2021-Odd/Repo09/blob/main/Screenshot_20210201-094546.jpg)
+![](https://github.com/A-Division-2020-2021-Odd/Repo09/blob/main/Screenshot_20210201-094546.jpg)
 
 #   NEED STATEMENT:
 

@@ -14,6 +14,7 @@ INTRODUCTION:
 The convinient method for object stamping is manual,it is very time consuming and in non-automatic form.Continous stamping or printing results in hand fatigue requires lots of efforts and also affects the accuracy to result so the manual method must be replaced by PLC Automation. Automatic stamping of object has recieved significant attention because automatic stamping is reliable and reproducible.this not only reduce manual effort but also gives more time for marketing also prevent danger which might occur when human being works in hazardous environment.Automation greatly improves the profiit and productivity,it is very scalable.
 
 Importance of stamping machine.
+
 A stamping press is a metal working machine tool used to shape by deforming it .
 If  stampimg machine used in Bakery to stamp sweets it reduces the workers and also does work more than workers.
 

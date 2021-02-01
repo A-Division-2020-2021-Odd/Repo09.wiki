@@ -5,11 +5,11 @@
    AUTOMATIC STAMPING MACHINE
 
 
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTElSsdG7b_QVkaS_SWPZtsEM)
+https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnf9Nd5qlM-FJiu-o9NsWGpbswIzJQG9Drjw&usqp=CAU
 
- 
 
- NEED STATEMENT:
+
+  NEED STATEMENT:
 
 The process of stamping/printing on the sweets is manual in the packaging marts.Continous manual stamping requires lot of effort and results in fatigue.To overcome this problem ,the Mart is in need of automatic stamping machine which can stamp designs on sweets.
 
@@ -55,7 +55,6 @@ All product automation processes require labeling or stamping as a last step to 
 
 
 https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnf9Nd5qlM-FJiu-o9NsWGpbswIzJQG9Drjw&usqp=CAU
-Show in folder
 
 
 

@@ -17,7 +17,7 @@
 |06|What should be the price of the machine?|It must not exceed Rs.4500.| # | 
 |07|How should the machine be?|It should be easy to use and durable.| # |
 |08|Should the machine be indoor or outdoor?|It must be indoor.| # |
-|09|What should be size of the product?|The product must be under 3 inch.| # |
+|09|What should be size of the product?|The product must be under 1.5 inch.| # |
 
 
 ## 1.2 Questions and answers with respect to helper

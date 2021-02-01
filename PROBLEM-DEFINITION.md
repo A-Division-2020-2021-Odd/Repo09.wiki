@@ -23,7 +23,7 @@
 ## 1.2 Questions and answers with respect to helper
 |Sl.no| Questions | Answers | Obj | Cons | Fun |
 |-----|-----------|---------|-----|------|-----|
-|01|What should be the size of the machine?|It should be 2 * 2 * 2 cubic feet.| |#|
+|01|What should be the size of the machine?|It should be1.5*1.5*1.5 cubic feet.| |#|
 |02|How should the machine be?|It should be user friendly and hygenic.|# |
 |03|Do you want any special requirement for the machine?|It should have internal wires and buttons.| |#|
 |04|What should be the weight of the machine?|It should be under 2 Kg.| |#|

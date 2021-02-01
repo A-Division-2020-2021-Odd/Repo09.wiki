@@ -8,18 +8,25 @@
 
 The process of stamping/printing on the sweets is manual in the packaging marts.Continous manual stamping requires lot of effort and results in fatigue.To overcome this problem ,the Mart is in need of automatic stamping machine which can stamp designs on sweets.
 
-
 INTRODUCTION:
 
 The convinient method for object stamping is manual,it is very time consuming and in non-automatic form.Continous stamping or printing results in hand fatigue requires lots of efforts and also affects the accuracy to result so the manual method must be replaced by PLC Automation. Automatic stamping of object has recieved significant attention because automatic stamping is reliable and reproducible.this not only reduce manual effort but also gives more time for marketing also prevent danger which might occur when human being works in hazardous environment.Automation greatly improves the profiit and productivity,it is very scalable.
 
 Importance of stamping machine.
 
+
 A stamping press is a metal working machine tool used to shape by deforming it .
 If  stampimg machine used in Bakery to stamp sweets it reduces the workers and also does work more than workers.
+Stamping machine laso works more faster than human beings.
 
 
- 
+ACTUAL PROBLEM.
+
+A manufacturing process can be defined as altering the configuration or shape of raw material and/or previously manufactured components with a combination of equipment, tools, and operators to create a new product. Over time, any manufacturing process becomes vulnerable to alteration through wear and misuse of the equipment or changes in the raw materials or components used, which ultimately can lead to process failure.
+Stamping can be used to determine why a manufacturing process fails to produce the desired result.
+Finally, it is essential that the process variables be understood. All manufacturing processes have variables; some are controlled within the process, and some are not. These variables must be identified for the process being studied:
+1. Controlled variables include the capabilities of the tools and equipment used in the process. When these are known, and the process result indicates that the deviations exceed the allowable limits for the tools or equipment, then a possible cause has been found.
+2. Uncontrolled variables include raw material and component variations, as well as operator error. Although these variables most often are responsible for creating problems, they are frequently overlooked. Consequently, causes of problems often are diagnosed incorrectly.
 
 
 SOURCE OF INFORMATION.
@@ -27,6 +34,12 @@ SOURCE OF INFORMATION.
 .Internet.
 
 .youtube.
+
+
+ABOUT THIS PROJECT.
+
+
+
 
 
 

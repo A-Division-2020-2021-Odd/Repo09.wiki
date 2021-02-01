@@ -2,7 +2,7 @@
 
 
 
-  AUTOMATIC STAMPING MACHINE
+ #  AUTOMATIC STAMPING MACHINE
 
 https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTElSsdG7b_QVkaS_SWPZ
 
@@ -12,11 +12,11 @@ https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTElSsdG7b_QVkaS_SWPZ
 
 The process of stamping/printing on the sweets is manual in the packaging marts.Continous manual stamping requires lot of effort and results in fatigue.To overcome this problem ,the Mart is in need of automatic stamping machine which can stamp designs on sweets.
 
-INTRODUCTION:
+# INTRODUCTION:
 
 The convinient method for object stamping is manual,it is very time consuming and in non-automatic form.Continous stamping or printing results in hand fatigue requires lots of efforts and also affects the accuracy to result so the manual method must be replaced by PLC Automation. Automatic stamping of object has recieved significant attention because automatic stamping is reliable and reproducible.this not only reduce manual effort but also gives more time for marketing also prevent danger which might occur when human being works in hazardous environment.Automation greatly improves the profiit and productivity,it is very scalable.
 
-Importance of stamping machine.
+# Importance of stamping machine.
 
 
 
@@ -25,7 +25,7 @@ If  stampimg machine used in Bakery to stamp sweets it reduces the workers and a
 Stamping machine laso works more faster than human beings.
 
 
-ACTUAL PROBLEM.
+# ACTUAL PROBLEM.
 
 A manufacturing process can be defined as altering the configuration or shape of raw material and/or previously manufactured components with a combination of equipment, tools, and operators to create a new product. Over time, any manufacturing process becomes vulnerable to alteration through wear and misuse of the equipment or changes in the raw materials or components used, which ultimately can lead to process failure.
 Stamping can be used to determine why a manufacturing process fails to produce the desired result.
@@ -36,7 +36,7 @@ Finally, it is essential that the process variables be understood. All manufactu
 
 
 
-SOURCE OF INFORMATION.
+# SOURCE OF INFORMATION.
 
 .Internet.
 
@@ -45,7 +45,7 @@ SOURCE OF INFORMATION.
 
 
 
-ABOUT THIS PROJECT.
+# ABOUT THIS PROJECT.
 
 All product automation processes require labeling or stamping as a last step to brand the finished product. Different types of products require different types of labeling/stamping mechanisms. Here we demonstrate a complete stamping/labeling system that stamps the logo on a square product as it moves on a conveyor. The system consists of a conveyor belt driven by a motor. The conveyor is used to lead the product to the stamping base. Once the product reaches the stamping base, the stamping assembly is active which is a combination of 2 pneumatic pistons integrated with a stamp. The stamping assembly presses the stamp on an inkpad and then moves to stamp the ink label onto the product. After this the product is push on towards the second conveyor belt and separated out of the system into a tray. The system is powered by a PLC and integrated with proximity sensor to detect product. The PLC is used to detect product at each stage, move the product through the system by operating the conveyors accordingly, operate stamping mechanism and then move the product to the final tray.
 

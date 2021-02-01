@@ -1,4 +1,4 @@
-## 1.LIST OF FUNCTIONS
+# ## 1.LIST OF FUNCTIONS
 ### * Hold one sweet at a time
 ### * Hold design
 ### * Change design

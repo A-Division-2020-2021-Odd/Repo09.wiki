@@ -62,6 +62,6 @@
 Design a Automatic stamping machine for a sweet mart,
 which should be an indoor machine used for stamping the sweets in the sweet mart. The machine should be easy to use, user friendly,durable, portable and Hygienic.
 
-The machine should be under 1.5 cubic feet of space. It should be able to stamp atleast 4 sweets per minute and must stamp for 2 designs .The weight of the machine should be under 2 kg and budget to build the machine must be under Rs.4000 and the sweet must be atleast 1.5 inch for stamping.
+The machine should be under 1.5 cubic feet of space. It should be able to stamp atleast 4 sweets per minute and must stamp for 2 designs .The weight of the machine should be under 2 kg and budget to build the machine must be under Rs.4500 and the sweet must be atleast 1.5 inch for stamping.
 
 The machine should have buttons to turn on and off the machine.The machine will hold the sweet after stamping and should be moved to the collecting box after stamping .

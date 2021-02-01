@@ -22,7 +22,8 @@ The convinient method for object stamping is manual,it is very time consuming an
    
 The main motive of the project is to create better employment for the disabled.
 A stamping press is a metal working machine tool used to shape by deforming it .
-If  stampimg machine used in Bakery to stamp sweets it reduces the workers and also does work more than workers.
+from ancient time the process of stamping is done manually.
+If  stampimg machine is used in Bakery to stamp sweets it reduces work of the workers and also does work more than workers.
 Stamping machine also works more faster than human beings.
 
 

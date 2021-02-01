@@ -4,9 +4,6 @@
 
  #  AUTOMATIC STAMPING MACHINE
 
-https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTElSsdG7b_QVkaS_SWPZ
-
-
 
 #   NEED STATEMENT:
 
@@ -53,9 +50,6 @@ All product automation processes require labeling or stamping as a last step to 
 
 
 
-
-
-https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnf9Nd5qlM-FJiu-o9NsWGpbswIzJQG9Drjw&usqp=CAU
 
 
 

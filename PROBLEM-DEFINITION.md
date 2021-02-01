@@ -12,7 +12,7 @@
 |01|What will you stamp with stamping machine?|Sweets like pedhas and biscuits, etc.| # |
 |02|How many sweets do you want to stamp per minute?|It should stamp 4 sweets per minute.|  |#|  #  |
 |03|How many designs do you want for stamping the sweets?|It should stamp 2 designs.|  | # | 
-|04|How much space do you want for the stamping machine?|It should be under 1.5*1.5*1.5 cubic feet.|  | # |
+|04|How much space do you want for the stamping machine?|It should be under 1.5 * 1.5 * 1.5 cubic feet.|  | # |
 |05|How many sweets it should stamp simultaneously?|Only one.|  | # |
 |06|What should be the price of the machine?|It must not exceed Rs.4500.| # | 
 |07|How should the machine be?|It should be easy to use and durable.| # |
@@ -23,7 +23,7 @@
 ## 1.2 Questions and answers with respect to helper
 |Sl.no| Questions | Answers | Obj | Cons | Fun |
 |-----|-----------|---------|-----|------|-----|
-|01|What should be the size of the machine?|It should be1.5*1.5*1.5 cubic feet.| |#|
+|01|What should be the size of the machine?|It should be1.5 * 1.5 * 1.5 cubic feet.| |#|
 |02|How should the machine be?|It should be user friendly and hygenic.|# |
 |03|Do you want any special requirement for the machine?|It should have internal wires and buttons.| |#|
 |04|What should be the weight of the machine?|It should be under 2 Kg.| |#|

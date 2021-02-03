@@ -70,7 +70,8 @@ All product automation processes require labeling or stamping as a last step to 
 ## List of componenets and sub-components  Used for the project with the detailed information About the working principle , construction,interaction aspects .
 |SI.NO|Componenets/parts uses|mechanism and principle identified|pictures|
 |-----|----------------------|----------------------------------|--------|
-
+|01|Arduino Mega|What is Arduino? Arduino is an open-source electronics platform based on easy-to-use hardware and software. Arduino boards are able to read inputs - light on a sensor, a finger on a button, or a Twitter message - and turn it into an output - activating a motor, turning on an LED, publishing something online.|      |
+|02|servomotor|
 	
 
 

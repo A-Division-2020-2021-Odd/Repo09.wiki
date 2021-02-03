@@ -75,8 +75,13 @@ All product automation processes require labeling or stamping as a last step to 
 |04|jumper wires|Jumper wires are simply wires that have connector pins at each end, allowing them to be used to connect two points to each other without soldering. Jumper wires are typically used with breadboards and other prototyping tools in order to make it easy to change a circuit as needed. Fairly simple|  |
 |05|Diodes|The most common function of a diode is to allow an electric current to pass in one direction (called the diode's forward direction), while blocking it in the opposite direction (the reverse direction). As such, the diode can be viewed as an electronic version of a check valve.|   |
 |06|Pneumatic actuators|Pneumatic actuators use instrument air pressure to apply force on the diaphragm to move the valve actuator and then to position valve stem. The following photograph shows a cut-away control valve, with a pneumatic diaphragm actuator mounted above the valve body.|  |
-|07|IR Sensors|Active infrared sensors both emit and detect infrared radiation. Active IR sensors have two parts: a light emitting diode (LED) and a receiver. When an object comes close to the sensor, the infrared light from the LED reflects off of the object and is detected by the receiver.|
+|07|IR Sensors|Active infrared sensors both emit and detect infrared radiation. Active IR sensors have two parts: a light emitting diode (LED) and a receiver. When an object comes close to the sensor, the infrared light from the LED reflects off of the object and is detected by the receiver.|  |
 
+## The Mechanism Behind the working of stamping machine .
+
+Stamping (also known as pressing) is the process of placing flat sheet metal in either blank or coil form into a stamping press where a tool and die surface forms the metal into a net shape. Stamping includes a variety of sheet-metal forming manufacturing processes, such as punching using a machine press or stamping press, blanking, embossing, bending, flanging, and coining.[1] This could be a single stage operation where every stroke of the press produces the desired form on the sheet metal part, or could occur through a series of stages. The process is usually carried out on sheet metal, but can also be used on other materials, such as polystyrene. Progressive dies are commonly fed from a coil of steel, coil reel for unwinding of coil to a straightener to level the coil and then into a feeder which advances the material into the press and die at a predetermined feed length. Depending on part complexity, the number of stations in the die can be determined.
+
+Stamping is usually done on cold metal sheet. See Forging for hot metal forming operations.
 	
 
 

@@ -91,7 +91,7 @@ Stamping is usually done on cold metal sheet. See Forging for hot metal forming 
 |02|plc,DC jack,DC pin ,jumper wires, Arduino,terminal blocks|
 |03|conveyer belt Battery Dcmotor, plc, programming device|
 |04|DC MOTOR, BATTERY|
-|05||,stepper motor,Arduino nano,Terminal blocks, jumper wires|
+|05|,stepper motor,Arduino nano,Terminal blocks, jumper wires|
 ## Reference
 
 

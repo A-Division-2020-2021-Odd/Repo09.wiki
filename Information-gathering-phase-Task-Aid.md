@@ -67,6 +67,10 @@ All product automation processes require labeling or stamping as a last step to 
 |07|https://youtu.be/5QRKnYz4QP4|Its a simple automatic stamping machine,which works only on pnuematic system.This video is available on youtube|conveyer belt,rollers,motor,pnuematic pipes,plc,ladder logic, sensor|DC motor,proximiaty sensors |In this case the main componenet are plc and proximately sensor .It mainly works on Ladder logic.|
 
 
+## List of componenets and sub-components  Used for the project with the detailed information About the working principle , construction,interaction aspects .
+|SI.NO|Componenets/parts uses|mechanism and principle identified|pictures|
+|     |                      |                                           |
+
 	
 
 

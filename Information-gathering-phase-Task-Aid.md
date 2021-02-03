@@ -69,7 +69,7 @@ All product automation processes require labeling or stamping as a last step to 
 
 ## List of componenets and sub-components  Used for the project with the detailed information About the working principle , construction,interaction aspects .
 |SI.NO|Componenets/parts uses|mechanism and principle identified|pictures|
-|     |                      |                                           |
+|-----|----------------------|----------------------------------|--------|
 
 	
 

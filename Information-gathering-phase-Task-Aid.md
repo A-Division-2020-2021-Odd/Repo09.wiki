@@ -75,7 +75,7 @@ Stamping (also known as pressing) is the process of placing flat sheet metal in 
 
 Stamping is usually done on cold metal sheet. See Forging for hot metal forming operations.
 
-
+## List the Mechanical components
 |SI.NO|List the Mechanical components|
 |-----|------------------------------|
 |01|Plastic wheels, DC motor,Stamping tool.,Roller,Screws bolts|

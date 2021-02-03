@@ -84,6 +84,14 @@ Stamping is usually done on cold metal sheet. See Forging for hot metal forming 
 |04|Belt,pulley,solenoid,small pulley|
 
 
+## List the Electronic components
+|SI.NO|List the Electronic components|
+|-----|------------------------------|
+|01|Battery.,Pneumatic actuators,Pneumatic fittings,Sensor,Programming software |
+|02|plc,DC jack,DC pin ,jumper wires, Arduino,terminal blocks|
+|03|conveyer belt Battery Dcmotor, plc, programming device|
+|04||DC MOTOR, BATTERY|
+
 ## Reference
 
 

@@ -27,6 +27,6 @@
 ### 4.2 Design 2
 ![Design 2.](https://github.com/A-Division-2020-2021-Odd/Repo09/blob/main/IMG_20210130_134607__01.jpg)
 ### 4.3 Design 3
-![Design 3.](https://github.com/A-Division-2020-2021-Odd/Repo09/blob/main/Screenshot_20210201-095522__01.jpg)
+![Design 3.](https://github.com/A-Division-2020-2021-Odd/Repo09/blob/main/IMG-20210203-WA0012__01.jpg)
 ### 4.4 Design 4 
 ![Design 4](https://github.com/A-Division-2020-2021-Odd/Repo09/blob/main/Screenshot_20210131-235248__01.jpg)

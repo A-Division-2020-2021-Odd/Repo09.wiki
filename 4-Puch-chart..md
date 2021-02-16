@@ -1,4 +1,4 @@
-# # 4 PUCH CHART.## 
+# # 4 Puch chart.## 
 |SI.NO|Objectives|Weightage|
    
        

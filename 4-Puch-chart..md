@@ -1,4 +1,6 @@
 # 4 Puch chart 
+
+* ## List of Objectives with Weightage.
 |SI.NO|Objectives|Weightage|
 |-----|----------|---------|
 |01|Stamp sweets|6|
@@ -10,7 +12,9 @@
 |07|Indoor machine|3|
 
 
-**### PUCH CHART.**
+
+
+* ##  PUCH CHART.
 |SI.NO|OBJECTIVES|WEIGHTAGE|DESIGN 1 |DESIGN 2|DESIGN 3|DESIGN 4 |
 |-----|----------|---------|---------|--------|--------|---------|
 |01|Stamp sweets|6|0|0|Datum|0|
@@ -24,18 +28,34 @@
 |09|  - score| |5|6||13|
 |10| Total||26|24||10|
 
+### The selected design is Design 1
 
-JUSTIFICATION
+* ## Justification
 
-|SI.NO|Objective|Given score|Justification|
-|-----|---------|-----------|-------------|
-|01|Stamp sweets|0||
+JUSTIFICATION FOR DESIGN 1.
+
+|SI.NO| Objective | Given score | Justification |
+|-----|-----------|-------------|---------------|
+|01|Stamp sweets|0|-|
 |02|Easy to use |+|In this design sweets are kept manually of taken out after stamping|
-|03|Durable|+|In this design no small sensers are used which can easily damaged|
+|03|Durable|+|In this design no small sensors are used which can easily damaged|
 |04|User friendly|+|The machine will be automatic on and off button to turn on and off machine.so it is easy to use|
-|05|Hygeine|+|The machine is easy to clean hence the hygiene will be maintainend |
+|05|Hygeine|+|The machine is easy to clean hence the hygiene will be maintained |
 |06|Portable|-|It has a rotating stamp which requires instruments to change the stamp |
 |07|Indoor machine|+|The machine will be small hence it can be kept indoor|
+
+JUSTIFICATION FOR DESIGN 2.
+
+|Sl no | Objective | Given score | Justification |
+|------|-----------|-------------|---------------|
+|01|Stamp sweets|0|-|
+|02|Easy to use |+|In this design sweets are kept manually of taken out after stamping|
+|03|Durable|-|In this design small sensors are used which are easily damaged hence it is not more durable.|
+|04|User friendly|+|The machine will be automatic on and off button to turn on and off machine.so it is easy to use|
+|05|Hygeine|+|The machine is easy to clean hence the hygiene will be maintained |
+|06|Portable|+|It has a screws to fit the stamps and machine is small which is easily portable. |
+|07|Indoor machine|+|The machine will be small hence it can be kept indoor|
+
 
 
 

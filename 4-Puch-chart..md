@@ -28,11 +28,10 @@
 |09|  - score| |5|6||13|
 |10| Total||26|24||10|
 
-### The selected design is Design 1
+### The selected design is Design 1.
 
 * ## Justification
-
-JUSTIFICATION FOR DESIGN 1.
+* ###  JUSTIFICATION FOR DESIGN 1.
 
 |SI.NO| Objective | Given score | Justification |
 |-----|-----------|-------------|---------------|
@@ -44,7 +43,7 @@ JUSTIFICATION FOR DESIGN 1.
 |06|Portable|-|It has a rotating stamp which requires instruments to change the stamp |
 |07|Indoor machine|+|The machine will be small hence it can be kept indoor|
 
-JUSTIFICATION FOR DESIGN 2.
+* ###  JUSTIFICATION FOR DESIGN 2.
 
 |Sl no | Objective | Given score | Justification |
 |------|-----------|-------------|---------------|

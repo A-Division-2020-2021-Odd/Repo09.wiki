@@ -1,4 +1,4 @@
-# # 4 Puch chart.## 
+# 4 Puch chart 
 |SI.NO|Objectives|Weightage|
 |-----|----------|---------|
 |01|Stamp sweets|6|
@@ -8,5 +8,11 @@
 |05|Hygeine|7|
 |06|Portable|5|
 |07|Indoor machine|3|
+
+
+**### PUCH CHART.**
+|SI.NO|OBJECTIVES|WEIGHTAGE|DESIGN 1 |DESIGN 2|DESIGN 3|DESIGN 4 |
+|-----|----------|---------|---------|--------|--------|---------|
+
    
        

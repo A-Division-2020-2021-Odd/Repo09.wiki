@@ -1,5 +1,12 @@
 # # 4 Puch chart.## 
 |SI.NO|Objectives|Weightage|
 |-----|----------|---------|
+|01|Stamp sweets|6|
+|02|Easy to use |8|
+|03|Durable|6|
+|04|User friendly|7|
+|05|Hygeine|7|
+|06|Portable|5|
+|07|Indoor machine|3|
    
        

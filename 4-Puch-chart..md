@@ -13,6 +13,8 @@
 **### PUCH CHART.**
 |SI.NO|OBJECTIVES|WEIGHTAGE|DESIGN 1 |DESIGN 2|DESIGN 3|DESIGN 4 |
 |-----|----------|---------|---------|--------|--------|---------|
+|01|Stamp sweets|6|0|0|Datum|0|
+
 
    
        

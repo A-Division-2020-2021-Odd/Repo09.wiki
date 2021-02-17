@@ -67,6 +67,8 @@
 06|Portable|-|It has a rotating stamp which requires instruments to change the stamp
 07|Indoor machine|+|The machine will be small hence it can be kept indoor
 
+## Final design selected
+![](https://github.com/A-Division-2020-2021-Odd/Repo09/blob/main/design%201..jpg)
 
 
 

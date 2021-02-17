@@ -62,10 +62,11 @@
 01|Stamp sweets|0|-
 02|Easy to use|+|In this design sweets are kept manually of taken out after stamping
 03|Durable|+|In this design no small sensors are used which can easily damaged
-04|User friendly|-|The machine will be automatic on and off button to turn on and off machine.so it is easy to use
+04|User friendly|-|It has hydraulic stamping which is difficult to handle
 05|Hygeine|+|The machine is easy to clean hence the hygiene will be maintained
 06|Portable|-|It has a rotating stamp which requires instruments to change the stamp
 07|Indoor machine|+|The machine will be small hence it can be kept indoor
+
 
 
 
